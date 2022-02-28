@@ -2,8 +2,6 @@
 
 SUBJECT: 	OSINT geolocation Civilian Casualty 1
 
-
-24/02/2022 Body covered by blanket in street where bombing was claimed to have happened
 DATE: 24/02/2022
 LINK: https://twitter.com/zyundex/status/1496735074720563203?s=21
 BRIEF DESCRIPTION: Body covered by blanket in street where bombing was claimed to have happened in Uman
